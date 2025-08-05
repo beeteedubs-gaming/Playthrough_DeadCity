@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="FacialAnimation.FacialAnimationModSettings">
+		<IgnoreEnableAnimationForRaceXenoTypeListAA>
+			<li>Human-AG_Helixien</li>
+			<li>Human-AG_Fleetkind</li>
+		</IgnoreEnableAnimationForRaceXenoTypeListAA>
+	</ModSettings>
+</SettingsBlock>

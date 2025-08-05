@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="ScariaContaminationPatch.ScariaContaminationPatchSettings">
+		<BerserkRageMtb>1</BerserkRageMtb>
+		<InstantKillChance>0.6</InstantKillChance>
+		<ImmunityGeneChance>0.05046948</ImmunityGeneChance>
+		<AllowInstantKillOfNonZombies>False</AllowInstantKillOfNonZombies>
+		<AllowInstantKillOfPlayerFaction>False</AllowInstantKillOfPlayerFaction>
+		<AllowInstantKillOfGuests>False</AllowInstantKillOfGuests>
+		<AllowAggressiveFoodHunt>True</AllowAggressiveFoodHunt>
+		<CriticalHeadshotCooldown>100</CriticalHeadshotCooldown>
+		<SurvivalDays>5</SurvivalDays>
+	</ModSettings>
+</SettingsBlock>

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="SleepMeditation.ModSettings">
+		<VPE_ExperienceMultiplier>2</VPE_ExperienceMultiplier>
+		<GainModifier>2</GainModifier>
+	</ModSettings>
+</SettingsBlock>

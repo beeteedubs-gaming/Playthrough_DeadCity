@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="RealRuins.RealRuins_ModSettings">
+		<ruinsCostCap>1.000001E+09</ruinsCostCap>
+		<startWithoutRuins>True</startWithoutRuins>
+		<defaultScatterOptions>
+			<scavengingMultiplier>0</scavengingMultiplier>
+			<itemCostLimit>973</itemCostLimit>
+			<decorationChance>0</decorationChance>
+			<trapChance>0</trapChance>
+		</defaultScatterOptions>
+		<planetaryRuinsOptions />
+	</ModSettings>
+</SettingsBlock>
